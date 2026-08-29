@@ -9,7 +9,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2020-08-31T13:21:02+00:00\n"
 "PO-Revision-Date: 2020-08-31T13:21:02+00:00\n"
-"Language: \n"
+"Language: ar\n"
+
 
 msgid "plugins.generic.shariff.displayName"
 msgstr "إضافة Shariff"
@@ -31,9 +32,6 @@ msgstr "Twitter"
 
 msgid "plugins.generic.shariff.settings.service.facebook"
 msgstr "Facebook"
-
-msgid "plugins.generic.shariff.settings.service.googleplus"
-msgstr "Google+"
 
 msgid "plugins.generic.shariff.settings.service.linkedin"
 msgstr "LinkedIn"
@@ -71,11 +69,16 @@ msgstr "Threema"
 msgid "plugins.generic.shariff.settings.service.weibo"
 msgstr "Weibo"
 
-msgid "plugins.generic.shariff.settings.service.tencent-weibo"
-msgstr "Tencent Weibo"
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.tencentweibo"
+msgstr "Tencent-Weibo"
 
 msgid "plugins.generic.shariff.settings.service.qzone"
 msgstr "Qzone"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.buffer"
+msgstr "Buffer"
 
 msgid "plugins.generic.shariff.settings.service.mail"
 msgstr "Mail"
@@ -85,6 +88,22 @@ msgstr "Print"
 
 msgid "plugins.generic.shariff.settings.service.info"
 msgstr "Info"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.flipboard"
+msgstr "Flipboard"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.pocket"
+msgstr "Pocket"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.telegram"
+msgstr "Telegram"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.vk"
+msgstr "vk"
 
 msgid "plugins.generic.shariff.settings.theme"
 msgstr "النمط"
@@ -119,8 +138,57 @@ msgstr "عمودية"
 msgid "plugins.generic.shariff.settings.orientation.horizontal"
 msgstr "أفقية"
 
-msgid "plugins.generic.shariff.settings.description"
-msgstr "إذا أردت عرض عدد المرات التي جرت فيها مشاركة الصفحة في مواقع التواصل الاجتماعي، لطفاً أنظر <a href=\"https://github.com/heiseonline/shariff-backend-php\" target=\"_blank\">خلفية برمجة Shariff بلغة PHP</a> مع ملف README الخاص بهذه الإضافة لمعرفة متطلبات عمل ذلك."
-
 msgid "plugins.generic.shariff.settings.note"
 msgstr "إذا أردت عرض عدد المرات التي جرت فيها مشاركة الصفحة في مواقع التواصل الاجتماعي، لطفاً أنظر <a href=\"https://github.com/heiseonline/shariff-backend-php\" target=\"_blank\">خلفية برمجة Shariff بلغة PHP</a> مع ملف README الخاص بهذه الإضافة لمعرفة متطلبات عمل ذلك."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.description"
+msgstr "ينفّذ هذا الملحق الخدمات كما يوفّرها <a href=\"https://github.com/heiseonline/shariff/releases\" target=\"_blank\">Shariff الإصدار 3.3.1</a>. ولمّا كان توافر هذه الخدمات قد يتغيّر دون إشعار، فمن المستحسن التحقّق من توافرها دورياً."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.note"
+msgstr "ينبغي أيضاً مراعاة أن بعض الخدمات قد لا تتوفّر إلا على أجهزة أو منصات بعينها (كالأجهزة المحمولة) أو مع تطبيقات مثبّتة بعينها (مثل Whatsapp). وسيدرج هذا الملحق أزرار المشاركة في واجهة OJS لكل الخدمات المحدَّدة أدناه، بصرف النظر عن توافر الخدمة على الجهاز أو المنصة المعنية."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.shared_content.note"
+msgstr "لا يشارك هذا الملحق مع مزوّد الخدمة المحدَّد سوى عنوان الصفحة. أما نوع المحتوى الذي يُعرض للجمهور فيعتمد على المزوّد المحدَّد ويُستخرج عادةً من البيانات الوصفية في ترويسة HTML. تحقّق من البيانات الوصفية التي تشاركها في ترويسة HTML لديك."
+
+#, fuzzy
+msgid "plugins.generic.shariff.share"
+msgstr "مشاركة"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffAdditionalOptions"
+msgstr "إعدادات إضافية"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG"
+msgstr "التوافق مع WCAG"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.description"
+msgstr "استخدم تبايناً لونياً متوافقاً مع WCAG."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.heise.description"
+msgstr "استخدم التباين اللوني الكلاسيكي."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading"
+msgstr "عنوان مربّع Shariff"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading.description"
+msgstr "اعرض عنواناً فوق مربّع Shariff (لاندماج أفضل مع بعض القوالب، وقد يتطلّب CSS إضافياً)."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink"
+msgstr "رابط مشاركة المنشور"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink.publicationUrl"
+msgstr "عنوان المنشور"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink.doiUrl"
+msgstr "عنوان DOI للمنشور (إن وُجد)"

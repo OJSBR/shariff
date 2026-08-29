@@ -1,0 +1,225 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: hu\n"
+
+
+#, fuzzy
+msgid "plugins.generic.shariff.displayName"
+msgstr "Shariff bővítmény"
+
+#, fuzzy
+msgid "plugins.generic.shariff.description"
+msgstr "Adjon közösségimédia-gombokat a webhelyéhez a látogatók magánszférájának veszélyeztetése nélkül, a <a href=\"https://github.com/heiseonline/shariff\" target=\"_blank\">Shariff</a> megoldással."
+
+#, fuzzy
+msgid "plugins.generic.shariff.block.displayName"
+msgstr "Shariff blokk bővítmény"
+
+#, fuzzy
+msgid "plugins.generic.shariff.block.description"
+msgstr "Adjon közösségimédia-gombokat a webhelyéhez a látogatók magánszférájának veszélyeztetése nélkül, a <a href=\"https://github.com/heiseonline/shariff\" target=\"_blank\">Shariff</a> megoldással."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service"
+msgstr "Szolgáltatások"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.twitter"
+msgstr "Twitter"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.facebook"
+msgstr "Facebook"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.linkedin"
+msgstr "LinkedIn"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.pinterest"
+msgstr "Pinterest"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.xing"
+msgstr "XING"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.whatsapp"
+msgstr "Whatsapp"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.addthis"
+msgstr "AddThis"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.tumblr"
+msgstr "Tumblr"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.flattr"
+msgstr "Flattr"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.diaspora"
+msgstr "diaspora*"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.reddit"
+msgstr "reddit"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.stumbleupon"
+msgstr "StumbleUpon"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.threema"
+msgstr "Threema"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.weibo"
+msgstr "Weibo"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.tencentweibo"
+msgstr "Tencent-Weibo"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.qzone"
+msgstr "Qzone"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.buffer"
+msgstr "Buffer"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.mail"
+msgstr "E-mail"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.print"
+msgstr "Nyomtatás"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.info"
+msgstr "Információ"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.flipboard"
+msgstr "Flipboard"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.pocket"
+msgstr "Pocket"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.telegram"
+msgstr "Telegram"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.vk"
+msgstr "vk"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme"
+msgstr "Téma"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme.standard"
+msgstr "alapértelmezett"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme.grey"
+msgstr "szürke"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme.white"
+msgstr "fehér"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position"
+msgstr "Elhelyezkedés"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position.footer"
+msgstr "lábléc"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position.sidebar"
+msgstr "oldalsáv"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position.submission"
+msgstr "a publikáció oldala"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.orientation"
+msgstr "Tájolás"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.orientation.vertical"
+msgstr "függőleges"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.orientation.horizontal"
+msgstr "vízszintes"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.note"
+msgstr "Ha meg szeretné jeleníteni, hányszor osztottak meg egy oldalt a közösségi médiában, a további követelményekért nézze meg a <a href=\"https://github.com/heiseonline/shariff-backend-php\" target=\"_blank\">Shariff PHP Backend</a> projektet és a bővítmény README fájlját."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.description"
+msgstr "Ez a bővítmény a <a href=\"https://github.com/heiseonline/shariff/releases\" target=\"_blank\">Shariff 3.3.1-es verziója</a> által nyújtott szolgáltatásokat valósítja meg. Mivel elérhetőségük előzetes értesítés nélkül változhat, érdemes rendszeresen ellenőrizni."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.note"
+msgstr "Azt is figyelembe kell venni, hogy egyes szolgáltatások csak bizonyos eszközökön vagy platformokon (például mobileszközökön), illetve bizonyos telepített alkalmazásokkal (például Whatsapp) érhetők el. Ez a bővítmény az alább kiválasztott összes szolgáltatáshoz megosztás gombot helyez el az OJS nyilvános felületén, függetlenül attól, hogy a szolgáltatás elérhető-e az adott eszközön vagy platformon."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.shared_content.note"
+msgstr "Ez a bővítmény csak az oldal URL-jét osztja meg a kiválasztott szolgáltatóval. Hogy nyilvánosan milyen tartalom jelenik meg, az a választott szolgáltatótól függ, és rendszerint a HTML fejléc metaadataiból származik. Ellenőrizze, milyen metaadatokat oszt meg a HTML fejlécében."
+
+#, fuzzy
+msgid "plugins.generic.shariff.share"
+msgstr "Megosztás"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffAdditionalOptions"
+msgstr "További beállítások"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG"
+msgstr "WCAG-megfelelés"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.description"
+msgstr "WCAG-nak megfelelő színkontraszt használata."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.heise.description"
+msgstr "A klasszikus színkontraszt használata."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading"
+msgstr "Shariff blokk fejléce"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading.description"
+msgstr "Fejléc megjelenítése a Shariff blokk fölött (egyes sablonokba való jobb illeszkedéshez; további css-t igényelhet)."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink"
+msgstr "A publikáció megosztási hivatkozása"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink.publicationUrl"
+msgstr "A publikáció URL-je"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink.doiUrl"
+msgstr "A publikáció DOI-URL-je (ha van)"

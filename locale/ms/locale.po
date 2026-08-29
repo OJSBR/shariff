@@ -1,0 +1,225 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: ms\n"
+
+
+#, fuzzy
+msgid "plugins.generic.shariff.displayName"
+msgstr "Pemalam Shariff"
+
+#, fuzzy
+msgid "plugins.generic.shariff.description"
+msgstr "Tambahkan butang media sosial pada laman anda tanpa menjejaskan privasi pengguna, menggunakan penyelesaian <a href=\"https://github.com/heiseonline/shariff\" target=\"_blank\">Shariff</a>."
+
+#, fuzzy
+msgid "plugins.generic.shariff.block.displayName"
+msgstr "Pemalam Blok Shariff"
+
+#, fuzzy
+msgid "plugins.generic.shariff.block.description"
+msgstr "Tambahkan butang media sosial pada laman anda tanpa menjejaskan privasi pengguna, menggunakan penyelesaian <a href=\"https://github.com/heiseonline/shariff\" target=\"_blank\">Shariff</a>."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service"
+msgstr "Perkhidmatan"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.twitter"
+msgstr "Twitter"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.facebook"
+msgstr "Facebook"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.linkedin"
+msgstr "LinkedIn"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.pinterest"
+msgstr "Pinterest"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.xing"
+msgstr "XING"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.whatsapp"
+msgstr "Whatsapp"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.addthis"
+msgstr "AddThis"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.tumblr"
+msgstr "Tumblr"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.flattr"
+msgstr "Flattr"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.diaspora"
+msgstr "diaspora*"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.reddit"
+msgstr "reddit"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.stumbleupon"
+msgstr "StumbleUpon"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.threema"
+msgstr "Threema"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.weibo"
+msgstr "Weibo"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.tencentweibo"
+msgstr "Tencent-Weibo"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.qzone"
+msgstr "Qzone"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.buffer"
+msgstr "Buffer"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.mail"
+msgstr "E-mel"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.print"
+msgstr "Cetak"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.info"
+msgstr "Maklumat"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.flipboard"
+msgstr "Flipboard"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.pocket"
+msgstr "Pocket"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.telegram"
+msgstr "Telegram"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.vk"
+msgstr "vk"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme"
+msgstr "Tema"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme.standard"
+msgstr "standard"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme.grey"
+msgstr "kelabu"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme.white"
+msgstr "putih"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position"
+msgstr "Kedudukan"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position.footer"
+msgstr "pengaki"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position.sidebar"
+msgstr "bar sisi"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position.submission"
+msgstr "halaman penerbitan"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.orientation"
+msgstr "Orientasi"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.orientation.vertical"
+msgstr "menegak"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.orientation.horizontal"
+msgstr "mendatar"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.note"
+msgstr "Jika anda ingin memaparkan berapa kali sesuatu halaman dikongsi di media sosial, sila rujuk <a href=\"https://github.com/heiseonline/shariff-backend-php\" target=\"_blank\">Shariff PHP Backend</a> dan fail README pemalam untuk keperluan tambahan."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.description"
+msgstr "Pemalam ini melaksanakan perkhidmatan sebagaimana disediakan oleh <a href=\"https://github.com/heiseonline/shariff/releases\" target=\"_blank\">Shariff versi 3.3.1</a>. Oleh sebab ketersediaan perkhidmatan ini boleh berubah tanpa notis, adalah wajar memeriksanya secara berkala."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.note"
+msgstr "Perlu juga diambil kira bahawa sesetengah perkhidmatan mungkin hanya tersedia pada peranti atau platform tertentu (cth. peranti mudah alih) atau apabila aplikasi tertentu dipasang (cth. Whatsapp). Pemalam ini akan menyertakan butang perkongsian pada antara muka awam OJS bagi semua perkhidmatan yang dipilih di bawah, tanpa mengira ketersediaan perkhidmatan pada peranti atau platform berkenaan."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.shared_content.note"
+msgstr "Pemalam ini hanya berkongsi URL halaman dengan penyedia perkhidmatan yang dipilih. Jenis kandungan yang dipaparkan kepada umum bergantung pada penyedia tersebut dan biasanya diambil daripada metadata pengepala HTML. Sila semak metadata yang anda kongsi dalam pengepala HTML anda."
+
+#, fuzzy
+msgid "plugins.generic.shariff.share"
+msgstr "Kongsi"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffAdditionalOptions"
+msgstr "Tetapan tambahan"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG"
+msgstr "Pematuhan WCAG"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.description"
+msgstr "Gunakan kontras warna yang mematuhi WCAG."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.heise.description"
+msgstr "Gunakan kontras warna klasik."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading"
+msgstr "Tajuk Blok Shariff"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading.description"
+msgstr "Papar tajuk di atas blok Shariff (untuk penyepaduan lebih baik dengan tema tertentu; mungkin memerlukan css tambahan)."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink"
+msgstr "Pautan perkongsian penerbitan"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink.publicationUrl"
+msgstr "URL penerbitan"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink.doiUrl"
+msgstr "URL DOI penerbitan (jika ada)"

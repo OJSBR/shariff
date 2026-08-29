@@ -1,0 +1,225 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: nb_NO\n"
+
+
+#, fuzzy
+msgid "plugins.generic.shariff.displayName"
+msgstr "Shariff-tillegg"
+
+#, fuzzy
+msgid "plugins.generic.shariff.description"
+msgstr "Legg til knapper for sosiale medier på nettstedet uten å gå på akkord med besøkendes personvern, med løsningen <a href=\"https://github.com/heiseonline/shariff\" target=\"_blank\">Shariff</a>."
+
+#, fuzzy
+msgid "plugins.generic.shariff.block.displayName"
+msgstr "Shariff-blokktillegg"
+
+#, fuzzy
+msgid "plugins.generic.shariff.block.description"
+msgstr "Legg til knapper for sosiale medier på nettstedet uten å gå på akkord med besøkendes personvern, med løsningen <a href=\"https://github.com/heiseonline/shariff\" target=\"_blank\">Shariff</a>."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service"
+msgstr "Tjenester"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.twitter"
+msgstr "Twitter"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.facebook"
+msgstr "Facebook"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.linkedin"
+msgstr "LinkedIn"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.pinterest"
+msgstr "Pinterest"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.xing"
+msgstr "XING"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.whatsapp"
+msgstr "Whatsapp"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.addthis"
+msgstr "AddThis"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.tumblr"
+msgstr "Tumblr"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.flattr"
+msgstr "Flattr"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.diaspora"
+msgstr "diaspora*"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.reddit"
+msgstr "reddit"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.stumbleupon"
+msgstr "StumbleUpon"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.threema"
+msgstr "Threema"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.weibo"
+msgstr "Weibo"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.tencentweibo"
+msgstr "Tencent-Weibo"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.qzone"
+msgstr "Qzone"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.buffer"
+msgstr "Buffer"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.mail"
+msgstr "E-post"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.print"
+msgstr "Skriv ut"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.info"
+msgstr "Info"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.flipboard"
+msgstr "Flipboard"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.pocket"
+msgstr "Pocket"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.telegram"
+msgstr "Telegram"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.vk"
+msgstr "vk"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme"
+msgstr "Tema"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme.standard"
+msgstr "standard"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme.grey"
+msgstr "grå"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme.white"
+msgstr "hvit"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position"
+msgstr "Plassering"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position.footer"
+msgstr "bunntekst"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position.sidebar"
+msgstr "sidefelt"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position.submission"
+msgstr "publikasjonsside"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.orientation"
+msgstr "Retning"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.orientation.vertical"
+msgstr "loddrett"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.orientation.horizontal"
+msgstr "vannrett"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.note"
+msgstr "Ønsker du å vise hvor ofte en side deles i sosiale medier, se <a href=\"https://github.com/heiseonline/shariff-backend-php\" target=\"_blank\">Shariff PHP Backend</a> og tilleggets README-fil for ytterligere krav."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.description"
+msgstr "Dette tillegget implementerer tjenester slik de leveres av <a href=\"https://github.com/heiseonline/shariff/releases\" target=\"_blank\">Shariff versjon 3.3.1</a>. Siden tilgjengeligheten kan endres uten varsel, bør du kontrollere den jevnlig."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.note"
+msgstr "Vær også oppmerksom på at enkelte tjenester bare kan være tilgjengelige på bestemte enheter eller plattformer (f.eks. mobile enheter) eller med bestemte apper installert (f.eks. Whatsapp). Dette tillegget setter inn deleknapper i OJS-grensesnittet for alle tjenestene som velges nedenfor, uavhengig av om tjenesten er tilgjengelig på den aktuelle enheten eller plattformen."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.shared_content.note"
+msgstr "Dette tillegget deler bare sidens URL med den valgte tjenesteleverandøren. Hvilken type innhold som vises offentlig, avhenger av leverandøren og hentes vanligvis fra metadataene i HTML-hodet. Kontroller hvilke metadata du deler i HTML-hodet ditt."
+
+#, fuzzy
+msgid "plugins.generic.shariff.share"
+msgstr "Del"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffAdditionalOptions"
+msgstr "Flere innstillinger"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG"
+msgstr "WCAG-samsvar"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.description"
+msgstr "Bruk fargekontrast som følger WCAG."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.heise.description"
+msgstr "Bruk den klassiske fargekontrasten."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading"
+msgstr "Overskrift for Shariff-blokken"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading.description"
+msgstr "Vis en overskrift over Shariff-blokken (for bedre integrasjon med enkelte temaer; kan kreve ekstra css)."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink"
+msgstr "Delingslenke for publikasjonen"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink.publicationUrl"
+msgstr "Publikasjonens URL"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink.doiUrl"
+msgstr "Publikasjonens DOI-URL (hvis den finnes)"

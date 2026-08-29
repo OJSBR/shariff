@@ -11,6 +11,7 @@ msgstr ""
 "PO-Revision-Date: 2020-08-31T13:22:07+00:00\n"
 "Language: fi\n"
 
+
 msgid "plugins.generic.shariff.displayName"
 msgstr "Shariff-lisäosa"
 
@@ -165,13 +166,10 @@ msgid "plugins.generic.shariff.settings.shariffShowBlockHeading.description"
 msgstr "Näytä otsikko Shariff-lohkon yläpuolella (parempi yhteensopivuus joidenkin teemojen kanssa, saattaa vaatia CSS-tyylien muokkaamista)."
 
 msgid "plugins.generic.shariff.settings.publicationSharingLink"
-msgstr "Publication Sharing Link"
 msgstr "Sisällön jakolinkki"
 
 msgid "plugins.generic.shariff.settings.publicationSharingLink.publicationUrl"
-msgstr "Publication URL"
 msgstr "Sisällön URL"
 
 msgid "plugins.generic.shariff.settings.publicationSharingLink.doiUrl"
-msgstr "Publication DOI URL (if available)"
 msgstr "Sisällön DOI (jos saatavilla)"

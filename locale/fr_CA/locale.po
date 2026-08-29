@@ -12,6 +12,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "Language: fr_CA\n"
 
+
 msgid "plugins.generic.shariff.displayName"
 msgstr "Plugiciel Shariff"
 
@@ -136,7 +137,7 @@ msgid "plugins.generic.shariff.settings.note"
 msgstr "Si vous voulez afficher la fréquence de partage d'une page sur les réseaux sociaux, veuillez consulter le <a href=\"https://github.com/heiseonline/shariff-backend-php\" target=\"_blank\">Shariff PHP Backend</a> et le fichier README du module pour connaître les autres exigences."
 
 msgid "plugins.generic.shariff.settings.service.description"
-msgstr "Ce plugiciel implémente les services fournis par <a href=\"https://github.com/heiseonline/shariff/releases\ target=\"_blank\">Shariff version 3.3.1</a>. Comme la disponibilité de ces services peut changer sans préavis, il est conseillé de vérifier régulièrement leur disponibilité."
+msgstr "Ce plugiciel implémente les services fournis par <a href=\"https://github.com/heiseonline/shariff/releases\\ target=\"_blank\">Shariff version 3.3.1</a>. Comme la disponibilité de ces services peut changer sans préavis, il est conseillé de vérifier régulièrement leur disponibilité."
 
 msgid "plugins.generic.shariff.settings.service.note"
 msgstr "Il faut également prendre en compte que certains services peuvent être disponibles uniquement sur des appareils ou des plateformes spécifiques (par exemple, les appareils mobiles) ou avec des applications spécifiques installées (par exemple, WhatsApp). Ce plugiciel ajoutera des boutons de partage dans l'interface frontale d'OJS pour tous les services sélectionnés ci-dessous, indépendamment de la disponibilité du service sur l'appareil ou la plateforme spécifique."
@@ -144,8 +145,32 @@ msgstr "Il faut également prendre en compte que certains services peuvent être
 msgid "plugins.generic.shariff.settings.service.shared_content.note"
 msgstr "Ce plugiciel ne partage l'URL de la page qu'avec le fournisseur de services sélectionné. Le type de contenu présenté au public dépend du fournisseur de services sélectionné et généralement est extrait des métadonnées des en-têtes HTML. Veuillez vérifier les métadonnées que vous partagez dans votre en-tête HTML."
 
+msgid "plugins.generic.shariff.share"
+msgstr "Partager"
+
 msgid "plugins.generic.shariff.settings.shariffAdditionalOptions"
 msgstr "Paramètres supplémentaires"
 
 msgid "plugins.generic.shariff.settings.shariffEnableWCAG"
 msgstr "Utiliser des couleurs conformes aux normes WCAG"
+
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.description"
+msgstr "Utiliser un contraste de couleurs conforme aux WCAG."
+
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.heise.description"
+msgstr "Utiliser le contraste de couleurs classique."
+
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading"
+msgstr "Titre du bloc Shariff"
+
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading.description"
+msgstr "Afficher un titre au-dessus du bloc Shariff (pour une meilleure intégration à certains thèmes; peut exiger du css supplémentaire)."
+
+msgid "plugins.generic.shariff.settings.publicationSharingLink"
+msgstr "Lien de partage de la publication"
+
+msgid "plugins.generic.shariff.settings.publicationSharingLink.publicationUrl"
+msgstr "URL de la publication"
+
+msgid "plugins.generic.shariff.settings.publicationSharingLink.doiUrl"
+msgstr "URL du DOI de la publication (si disponible)"

@@ -1,0 +1,171 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: nl\n"
+
+
+msgid "plugins.generic.shariff.displayName"
+msgstr "Shariff-plug-in"
+
+msgid "plugins.generic.shariff.description"
+msgstr "Voeg socialemediaknoppen aan uw site toe zonder de privacy van bezoekers aan te tasten, met de oplossing <a href=\"https://github.com/heiseonline/shariff\" target=\"_blank\">Shariff</a>."
+
+msgid "plugins.generic.shariff.block.displayName"
+msgstr "Shariff-blokplug-in"
+
+msgid "plugins.generic.shariff.block.description"
+msgstr "Voeg socialemediaknoppen aan uw site toe zonder de privacy van bezoekers aan te tasten, met de oplossing <a href=\"https://github.com/heiseonline/shariff\" target=\"_blank\">Shariff</a>."
+
+msgid "plugins.generic.shariff.settings.service"
+msgstr "Diensten"
+
+msgid "plugins.generic.shariff.settings.service.twitter"
+msgstr "Twitter"
+
+msgid "plugins.generic.shariff.settings.service.facebook"
+msgstr "Facebook"
+
+msgid "plugins.generic.shariff.settings.service.linkedin"
+msgstr "LinkedIn"
+
+msgid "plugins.generic.shariff.settings.service.pinterest"
+msgstr "Pinterest"
+
+msgid "plugins.generic.shariff.settings.service.xing"
+msgstr "XING"
+
+msgid "plugins.generic.shariff.settings.service.whatsapp"
+msgstr "Whatsapp"
+
+msgid "plugins.generic.shariff.settings.service.addthis"
+msgstr "AddThis"
+
+msgid "plugins.generic.shariff.settings.service.tumblr"
+msgstr "Tumblr"
+
+msgid "plugins.generic.shariff.settings.service.flattr"
+msgstr "Flattr"
+
+msgid "plugins.generic.shariff.settings.service.diaspora"
+msgstr "diaspora*"
+
+msgid "plugins.generic.shariff.settings.service.reddit"
+msgstr "reddit"
+
+msgid "plugins.generic.shariff.settings.service.stumbleupon"
+msgstr "StumbleUpon"
+
+msgid "plugins.generic.shariff.settings.service.threema"
+msgstr "Threema"
+
+msgid "plugins.generic.shariff.settings.service.weibo"
+msgstr "Weibo"
+
+msgid "plugins.generic.shariff.settings.service.tencentweibo"
+msgstr "Tencent-Weibo"
+
+msgid "plugins.generic.shariff.settings.service.qzone"
+msgstr "Qzone"
+
+msgid "plugins.generic.shariff.settings.service.buffer"
+msgstr "Buffer"
+
+msgid "plugins.generic.shariff.settings.service.mail"
+msgstr "E-mail"
+
+msgid "plugins.generic.shariff.settings.service.print"
+msgstr "Afdrukken"
+
+msgid "plugins.generic.shariff.settings.service.info"
+msgstr "Info"
+
+msgid "plugins.generic.shariff.settings.service.flipboard"
+msgstr "Flipboard"
+
+msgid "plugins.generic.shariff.settings.service.pocket"
+msgstr "Pocket"
+
+msgid "plugins.generic.shariff.settings.service.telegram"
+msgstr "Telegram"
+
+msgid "plugins.generic.shariff.settings.service.vk"
+msgstr "vk"
+
+msgid "plugins.generic.shariff.settings.theme"
+msgstr "Thema"
+
+msgid "plugins.generic.shariff.settings.theme.standard"
+msgstr "standaard"
+
+msgid "plugins.generic.shariff.settings.theme.grey"
+msgstr "grijs"
+
+msgid "plugins.generic.shariff.settings.theme.white"
+msgstr "wit"
+
+msgid "plugins.generic.shariff.settings.position"
+msgstr "Positie"
+
+msgid "plugins.generic.shariff.settings.position.footer"
+msgstr "voettekst"
+
+msgid "plugins.generic.shariff.settings.position.sidebar"
+msgstr "zijbalk"
+
+msgid "plugins.generic.shariff.settings.position.submission"
+msgstr "publicatiepagina"
+
+msgid "plugins.generic.shariff.settings.orientation"
+msgstr "Oriëntatie"
+
+msgid "plugins.generic.shariff.settings.orientation.vertical"
+msgstr "verticaal"
+
+msgid "plugins.generic.shariff.settings.orientation.horizontal"
+msgstr "horizontaal"
+
+msgid "plugins.generic.shariff.settings.note"
+msgstr "Wilt u tonen hoe vaak een pagina op sociale media is gedeeld, raadpleeg dan de <a href=\"https://github.com/heiseonline/shariff-backend-php\" target=\"_blank\">Shariff PHP Backend</a> en het README-bestand van de plug-in voor de aanvullende vereisten."
+
+msgid "plugins.generic.shariff.settings.service.description"
+msgstr "Deze plug-in implementeert de diensten zoals geleverd door <a href=\"https://github.com/heiseonline/shariff/releases\" target=\"_blank\">Shariff versie 3.3.1</a>. Omdat de beschikbaarheid ervan zonder aankondiging kan veranderen, is het raadzaam die regelmatig te controleren."
+
+msgid "plugins.generic.shariff.settings.service.note"
+msgstr "Houd er ook rekening mee dat sommige diensten alleen beschikbaar zijn op bepaalde apparaten of platforms (bijvoorbeeld mobiele apparaten) of met bepaalde geïnstalleerde apps (bijvoorbeeld Whatsapp). Deze plug-in plaatst deelknoppen in de OJS-frontend voor alle hieronder geselecteerde diensten, ongeacht of de dienst op dat apparaat of platform beschikbaar is."
+
+msgid "plugins.generic.shariff.settings.service.shared_content.note"
+msgstr "Deze plug-in deelt alleen de URL van de pagina met de gekozen dienstverlener. Welk soort inhoud publiek wordt getoond, hangt af van die dienstverlener en wordt meestal uit de metadata in de HTML-header gehaald. Controleer welke metadata u in uw HTML-header deelt."
+
+msgid "plugins.generic.shariff.share"
+msgstr "Delen"
+
+msgid "plugins.generic.shariff.settings.shariffAdditionalOptions"
+msgstr "Aanvullende instellingen"
+
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG"
+msgstr "WCAG-conformiteit"
+
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.description"
+msgstr "Gebruik een WCAG-conform kleurcontrast."
+
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.heise.description"
+msgstr "Gebruik het klassieke kleurcontrast."
+
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading"
+msgstr "Kop van het Shariff-blok"
+
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading.description"
+msgstr "Toon een kop boven het Shariff-blok (voor betere integratie met bepaalde thema's; kan extra css vereisen)."
+
+msgid "plugins.generic.shariff.settings.publicationSharingLink"
+msgstr "Deellink van de publicatie"
+
+msgid "plugins.generic.shariff.settings.publicationSharingLink.publicationUrl"
+msgstr "URL van de publicatie"
+
+msgid "plugins.generic.shariff.settings.publicationSharingLink.doiUrl"
+msgstr "DOI-URL van de publicatie (indien beschikbaar)"

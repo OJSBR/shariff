@@ -1,10 +1,10 @@
 # Shariff — OJS/OMP plugin (OJSBR build with Portuguese translations)
 
 [![OJS](https://img.shields.io/badge/OJS-3.5-brightgreen)](https://pkp.sfu.ca/ojs/)
-[![Version](https://img.shields.io/badge/version-3.5.1.2-blue)](version.xml)
+[![Version](https://img.shields.io/badge/version-3.5.1.3-blue)](version.xml)
 [![License](https://img.shields.io/badge/license-GPL--3.0-lightgrey)](LICENSE)
 
-**⬇️ Install package:** [OJS/OMP 3.5](https://github.com/OJSBR/shariff/releases/download/3.5.1.2/shariff-3.5.1.2.tar.gz) — or browse all [Releases](../../releases).
+**⬇️ Install package:** [OJS/OMP 3.5](https://github.com/OJSBR/shariff/releases/download/3.5.1.3/shariff-3.5.1.3.tar.gz) — or browse all [Releases](../../releases).
 
 The **Shariff** plugin adds social media buttons to OJS/OMP without compromising the privacy of
 website users, using the [Shariff solution by heise online](https://github.com/heiseonline/shariff).
@@ -32,7 +32,7 @@ top of an existing official install. No other file was touched.
 
 | PKP version | Branch | Plugin release | Upstream base |
 |-------------|--------|----------------|---------------|
-| OJS/OMP 3.5.x | [`stable-3_5_0`](../../tree/stable-3_5_0) *(default)* | 3.5.1.2 | [`ojsde/shariff@140b457`](https://github.com/ojsde/shariff/commit/140b457) (3.5.1.1) |
+| OJS/OMP 3.5.x | [`stable-3_5_0`](../../tree/stable-3_5_0) *(default)* | 3.5.1.3 | [`ojsde/shariff@140b457`](https://github.com/ojsde/shariff/commit/140b457) (3.5.1.1) |
 
 > Running 3.4 or earlier? Use the official repository:
 > [ojsde/shariff](https://github.com/ojsde/shariff). Note that the `pt_PT` folder there carries the

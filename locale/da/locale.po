@@ -9,7 +9,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2020-08-31T13:21:20+00:00\n"
 "PO-Revision-Date: 2020-08-31T13:21:20+00:00\n"
-"Language: \n"
+"Language: da\n"
+
 
 msgid "plugins.generic.shariff.displayName"
 msgstr "Shariff Plug-in"
@@ -31,9 +32,6 @@ msgstr "Twitter"
 
 msgid "plugins.generic.shariff.settings.service.facebook"
 msgstr "Facebook"
-
-msgid "plugins.generic.shariff.settings.service.googleplus"
-msgstr "Google+"
 
 msgid "plugins.generic.shariff.settings.service.linkedin"
 msgstr "LinkedIn"
@@ -71,11 +69,14 @@ msgstr "Threema"
 msgid "plugins.generic.shariff.settings.service.weibo"
 msgstr "Weibo"
 
-msgid "plugins.generic.shariff.settings.service.tencent-weibo"
-msgstr "Tencent Weibo"
+msgid "plugins.generic.shariff.settings.service.tencentweibo"
+msgstr "Tencent-Weibo"
 
 msgid "plugins.generic.shariff.settings.service.qzone"
 msgstr "Qzone"
+
+msgid "plugins.generic.shariff.settings.service.buffer"
+msgstr "Buffer"
 
 msgid "plugins.generic.shariff.settings.service.mail"
 msgstr "Mail"
@@ -85,6 +86,18 @@ msgstr "Print"
 
 msgid "plugins.generic.shariff.settings.service.info"
 msgstr "Info"
+
+msgid "plugins.generic.shariff.settings.service.flipboard"
+msgstr "Flipboard"
+
+msgid "plugins.generic.shariff.settings.service.pocket"
+msgstr "Pocket"
+
+msgid "plugins.generic.shariff.settings.service.telegram"
+msgstr "Telegram"
+
+msgid "plugins.generic.shariff.settings.service.vk"
+msgstr "vk"
 
 msgid "plugins.generic.shariff.settings.theme"
 msgstr "Theme"
@@ -122,24 +135,6 @@ msgstr "horizontal"
 msgid "plugins.generic.shariff.settings.note"
 msgstr "Hvis du gerne vil vise tallene for hvor ofte en side deles på de sociale medier, skal du se nærmere på <a href=\"https://github.com/heiseonline/shariff-backend-php\" target=\"_blank\">Shariff PHP Backend</a> og plug-in README-filen angående yderligere krav."
 
-msgid "plugins.generic.shariff.settings.service.buffer"
-msgstr "Buffer"
-
-msgid "plugins.generic.shariff.settings.service.flipboard"
-msgstr "Flipboard"
-
-msgid "plugins.generic.shariff.settings.service.tencentweibo"
-msgstr "Tencent-Weibo"
-
-msgid "plugins.generic.shariff.settings.service.pocket"
-msgstr "Pocket"
-
-msgid "plugins.generic.shariff.settings.service.telegram"
-msgstr "Telegram"
-
-msgid "plugins.generic.shariff.settings.service.vk"
-msgstr "vk"
-
 msgid "plugins.generic.shariff.settings.service.description"
 msgstr "Denne plugin implementerer tjenester leveret af <a href=\"https://github.com/heiseonline/shariff/releases\" target=\"_blank\"> Shariff version 3.3.1</a>. Da tilgængeligheden af disse tjenester kan ændre sig uden varsel, tilrådes det at kontrollere tilgængeligheden regelmæssigt."
 
@@ -148,3 +143,43 @@ msgstr "Det bør også påtænkes, at nogle tjenester muligvis kun er tilgængel
 
 msgid "plugins.generic.shariff.settings.service.shared_content.note"
 msgstr "Denne plugin deler kun side-URL med den valgte tjenesteudbyder. Det indhold, der præsenteres for læseren, afhænger af den valgte tjenesteudbyder og ekstraheres normalt fra HTML-headerens metadata. Kontroller derfor, hvilke metadata du deler i din HTML-header."
+
+#, fuzzy
+msgid "plugins.generic.shariff.share"
+msgstr "Del"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffAdditionalOptions"
+msgstr "Yderligere indstillinger"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG"
+msgstr "WCAG-overholdelse"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.description"
+msgstr "Brug farvekontrast, der overholder WCAG."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.heise.description"
+msgstr "Brug den klassiske farvekontrast."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading"
+msgstr "Overskrift på Shariff-blokken"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading.description"
+msgstr "Vis en overskrift over Shariff-blokken (for bedre integration med visse temaer; kan kræve ekstra css)."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink"
+msgstr "Delelink til publikationen"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink.publicationUrl"
+msgstr "Publikationens URL"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink.doiUrl"
+msgstr "Publikationens DOI-URL (hvis den findes)"

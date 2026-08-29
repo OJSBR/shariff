@@ -1,0 +1,225 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: fa\n"
+
+
+#, fuzzy
+msgid "plugins.generic.shariff.displayName"
+msgstr "افزونهٔ Shariff"
+
+#, fuzzy
+msgid "plugins.generic.shariff.description"
+msgstr "با راهکار <a href=\"https://github.com/heiseonline/shariff\" target=\"_blank\">Shariff</a> دکمه‌های شبکه‌های اجتماعی را بدون به‌خطر انداختن حریم خصوصی کاربران به سایت خود بیفزایید."
+
+#, fuzzy
+msgid "plugins.generic.shariff.block.displayName"
+msgstr "افزونهٔ بلوک Shariff"
+
+#, fuzzy
+msgid "plugins.generic.shariff.block.description"
+msgstr "با راهکار <a href=\"https://github.com/heiseonline/shariff\" target=\"_blank\">Shariff</a> دکمه‌های شبکه‌های اجتماعی را بدون به‌خطر انداختن حریم خصوصی کاربران به سایت خود بیفزایید."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service"
+msgstr "سرویس‌ها"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.twitter"
+msgstr "Twitter"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.facebook"
+msgstr "Facebook"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.linkedin"
+msgstr "LinkedIn"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.pinterest"
+msgstr "Pinterest"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.xing"
+msgstr "XING"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.whatsapp"
+msgstr "Whatsapp"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.addthis"
+msgstr "AddThis"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.tumblr"
+msgstr "Tumblr"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.flattr"
+msgstr "Flattr"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.diaspora"
+msgstr "diaspora*"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.reddit"
+msgstr "reddit"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.stumbleupon"
+msgstr "StumbleUpon"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.threema"
+msgstr "Threema"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.weibo"
+msgstr "Weibo"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.tencentweibo"
+msgstr "Tencent-Weibo"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.qzone"
+msgstr "Qzone"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.buffer"
+msgstr "Buffer"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.mail"
+msgstr "ایمیل"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.print"
+msgstr "چاپ"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.info"
+msgstr "اطلاعات"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.flipboard"
+msgstr "Flipboard"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.pocket"
+msgstr "Pocket"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.telegram"
+msgstr "Telegram"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.vk"
+msgstr "vk"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme"
+msgstr "پوسته"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme.standard"
+msgstr "استاندارد"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme.grey"
+msgstr "خاکستری"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme.white"
+msgstr "سفید"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position"
+msgstr "موقعیت"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position.footer"
+msgstr "پاورقی"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position.sidebar"
+msgstr "نوار کناری"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position.submission"
+msgstr "صفحهٔ انتشار"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.orientation"
+msgstr "جهت"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.orientation.vertical"
+msgstr "عمودی"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.orientation.horizontal"
+msgstr "افقی"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.note"
+msgstr "اگر می‌خواهید شمار دفعات هم‌رسانی یک صفحه در شبکه‌های اجتماعی را نشان دهید، برای پیش‌نیازهای بیشتر به <a href=\"https://github.com/heiseonline/shariff-backend-php\" target=\"_blank\">Shariff PHP Backend</a> و پروندهٔ README افزونه مراجعه کنید."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.description"
+msgstr "این افزونه سرویس‌ها را همان‌گونه که <a href=\"https://github.com/heiseonline/shariff/releases\" target=\"_blank\">Shariff نسخهٔ ۳٫۳٫۱</a> ارائه می‌کند پیاده می‌سازد. چون در دسترس بودن این سرویس‌ها ممکن است بدون اطلاع تغییر کند، بررسی دوره‌ای آن توصیه می‌شود."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.note"
+msgstr "همچنین در نظر داشته باشید که برخی سرویس‌ها ممکن است تنها روی دستگاه‌ها یا سکوهای خاص (مثلاً دستگاه‌های همراه) یا با نصب برنامه‌های خاص (مثلاً Whatsapp) در دسترس باشند. این افزونه دکمه‌های هم‌رسانی را برای همهٔ سرویس‌های انتخاب‌شدهٔ زیر در رابط OJS قرار می‌دهد، صرف‌نظر از در دسترس بودن سرویس روی آن دستگاه یا سکو."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.shared_content.note"
+msgstr "این افزونه تنها نشانی صفحه را با ارائه‌دهندهٔ سرویس انتخاب‌شده هم‌رسان می‌کند. نوع محتوایی که به عموم نشان داده می‌شود به همان ارائه‌دهنده بستگی دارد و معمولاً از فرادادهٔ سرصفحهٔ HTML استخراج می‌شود. بررسی کنید در سرصفحهٔ HTML خود چه فراداده‌ای را به اشتراک می‌گذارید."
+
+#, fuzzy
+msgid "plugins.generic.shariff.share"
+msgstr "هم‌رسانی"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffAdditionalOptions"
+msgstr "تنظیمات بیشتر"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG"
+msgstr "سازگاری با WCAG"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.description"
+msgstr "استفاده از کنتراست رنگی سازگار با WCAG."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.heise.description"
+msgstr "استفاده از کنتراست رنگی کلاسیک."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading"
+msgstr "سرنویس بلوک Shariff"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading.description"
+msgstr "نمایش سرنویس بالای بلوک Shariff (برای هماهنگی بهتر با برخی پوسته‌ها؛ ممکن است css بیشتری لازم باشد)."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink"
+msgstr "پیوند هم‌رسانی انتشار"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink.publicationUrl"
+msgstr "نشانی انتشار"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink.doiUrl"
+msgstr "نشانی DOI انتشار (در صورت وجود)"

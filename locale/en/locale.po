@@ -9,7 +9,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2020-08-31T13:22:07+00:00\n"
 "PO-Revision-Date: 2020-08-31T13:22:07+00:00\n"
-"Language: \n"
+"Language: en\n"
+
 
 msgid "plugins.generic.shariff.displayName"
 msgstr "Shariff Plugin"

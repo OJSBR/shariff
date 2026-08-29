@@ -1,0 +1,171 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: ca\n"
+
+
+msgid "plugins.generic.shariff.displayName"
+msgstr "Connector Shariff"
+
+msgid "plugins.generic.shariff.description"
+msgstr "Afegiu botons de xarxes socials al vostre lloc sense comprometre la privadesa dels usuaris, amb la solució <a href=\"https://github.com/heiseonline/shariff\" target=\"_blank\">Shariff</a>."
+
+msgid "plugins.generic.shariff.block.displayName"
+msgstr "Connector de bloc Shariff"
+
+msgid "plugins.generic.shariff.block.description"
+msgstr "Afegiu botons de xarxes socials al vostre lloc sense comprometre la privadesa dels usuaris, amb la solució <a href=\"https://github.com/heiseonline/shariff\" target=\"_blank\">Shariff</a>."
+
+msgid "plugins.generic.shariff.settings.service"
+msgstr "Serveis"
+
+msgid "plugins.generic.shariff.settings.service.twitter"
+msgstr "Twitter"
+
+msgid "plugins.generic.shariff.settings.service.facebook"
+msgstr "Facebook"
+
+msgid "plugins.generic.shariff.settings.service.linkedin"
+msgstr "LinkedIn"
+
+msgid "plugins.generic.shariff.settings.service.pinterest"
+msgstr "Pinterest"
+
+msgid "plugins.generic.shariff.settings.service.xing"
+msgstr "XING"
+
+msgid "plugins.generic.shariff.settings.service.whatsapp"
+msgstr "Whatsapp"
+
+msgid "plugins.generic.shariff.settings.service.addthis"
+msgstr "AddThis"
+
+msgid "plugins.generic.shariff.settings.service.tumblr"
+msgstr "Tumblr"
+
+msgid "plugins.generic.shariff.settings.service.flattr"
+msgstr "Flattr"
+
+msgid "plugins.generic.shariff.settings.service.diaspora"
+msgstr "diaspora*"
+
+msgid "plugins.generic.shariff.settings.service.reddit"
+msgstr "reddit"
+
+msgid "plugins.generic.shariff.settings.service.stumbleupon"
+msgstr "StumbleUpon"
+
+msgid "plugins.generic.shariff.settings.service.threema"
+msgstr "Threema"
+
+msgid "plugins.generic.shariff.settings.service.weibo"
+msgstr "Weibo"
+
+msgid "plugins.generic.shariff.settings.service.tencentweibo"
+msgstr "Tencent-Weibo"
+
+msgid "plugins.generic.shariff.settings.service.qzone"
+msgstr "Qzone"
+
+msgid "plugins.generic.shariff.settings.service.buffer"
+msgstr "Buffer"
+
+msgid "plugins.generic.shariff.settings.service.mail"
+msgstr "Correu"
+
+msgid "plugins.generic.shariff.settings.service.print"
+msgstr "Imprimeix"
+
+msgid "plugins.generic.shariff.settings.service.info"
+msgstr "Informació"
+
+msgid "plugins.generic.shariff.settings.service.flipboard"
+msgstr "Flipboard"
+
+msgid "plugins.generic.shariff.settings.service.pocket"
+msgstr "Pocket"
+
+msgid "plugins.generic.shariff.settings.service.telegram"
+msgstr "Telegram"
+
+msgid "plugins.generic.shariff.settings.service.vk"
+msgstr "vk"
+
+msgid "plugins.generic.shariff.settings.theme"
+msgstr "Tema"
+
+msgid "plugins.generic.shariff.settings.theme.standard"
+msgstr "estàndard"
+
+msgid "plugins.generic.shariff.settings.theme.grey"
+msgstr "gris"
+
+msgid "plugins.generic.shariff.settings.theme.white"
+msgstr "blanc"
+
+msgid "plugins.generic.shariff.settings.position"
+msgstr "Posició"
+
+msgid "plugins.generic.shariff.settings.position.footer"
+msgstr "peu de pàgina"
+
+msgid "plugins.generic.shariff.settings.position.sidebar"
+msgstr "barra lateral"
+
+msgid "plugins.generic.shariff.settings.position.submission"
+msgstr "pàgina de la publicació"
+
+msgid "plugins.generic.shariff.settings.orientation"
+msgstr "Orientació"
+
+msgid "plugins.generic.shariff.settings.orientation.vertical"
+msgstr "vertical"
+
+msgid "plugins.generic.shariff.settings.orientation.horizontal"
+msgstr "horitzontal"
+
+msgid "plugins.generic.shariff.settings.note"
+msgstr "Si voleu mostrar quantes vegades s'ha compartit una pàgina a les xarxes socials, consulteu el <a href=\"https://github.com/heiseonline/shariff-backend-php\" target=\"_blank\">Shariff PHP Backend</a> i el fitxer README del connector per als requisits addicionals."
+
+msgid "plugins.generic.shariff.settings.service.description"
+msgstr "Aquest connector implementa els serveis tal com els ofereix <a href=\"https://github.com/heiseonline/shariff/releases\" target=\"_blank\">Shariff versió 3.3.1</a>. Com que la disponibilitat d'aquests serveis pot canviar sense avís, convé comprovar-la periòdicament."
+
+msgid "plugins.generic.shariff.settings.service.note"
+msgstr "Cal tenir en compte també que alguns serveis només poden estar disponibles en determinats dispositius o plataformes (per exemple, dispositius mòbils) o amb determinades aplicacions instal·lades (per exemple, Whatsapp). Aquest connector inclourà botons de compartició al frontal de l'OJS per a tots els serveis seleccionats a continuació, independentment de la disponibilitat del servei en el dispositiu o la plataforma concrets."
+
+msgid "plugins.generic.shariff.settings.service.shared_content.note"
+msgstr "Aquest connector només comparteix l'URL de la pàgina amb el proveïdor de servei seleccionat. El tipus de contingut que es presenta al públic depèn del proveïdor triat i normalment s'extreu de les metadades de la capçalera HTML. Comproveu quines metadades compartiu a la vostra capçalera HTML."
+
+msgid "plugins.generic.shariff.share"
+msgstr "Comparteix"
+
+msgid "plugins.generic.shariff.settings.shariffAdditionalOptions"
+msgstr "Configuració addicional"
+
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG"
+msgstr "Conformitat amb les WCAG"
+
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.description"
+msgstr "Utilitza un contrast de color conforme a les WCAG."
+
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.heise.description"
+msgstr "Utilitza el contrast de color clàssic."
+
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading"
+msgstr "Encapçalament del bloc Shariff"
+
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading.description"
+msgstr "Mostra un encapçalament sobre el bloc Shariff (per integrar-lo millor amb certs temes; pot requerir css addicional)."
+
+msgid "plugins.generic.shariff.settings.publicationSharingLink"
+msgstr "Enllaç per compartir la publicació"
+
+msgid "plugins.generic.shariff.settings.publicationSharingLink.publicationUrl"
+msgstr "URL de la publicació"
+
+msgid "plugins.generic.shariff.settings.publicationSharingLink.doiUrl"
+msgstr "URL del DOI de la publicació (si n'hi ha)"

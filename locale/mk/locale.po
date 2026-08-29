@@ -1,0 +1,225 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: mk\n"
+
+
+#, fuzzy
+msgid "plugins.generic.shariff.displayName"
+msgstr "Приклучок Shariff"
+
+#, fuzzy
+msgid "plugins.generic.shariff.description"
+msgstr "Додајте копчиња за социјални мрежи на вашата страница без да ја загрозите приватноста на посетителите, со решението <a href=\"https://github.com/heiseonline/shariff\" target=\"_blank\">Shariff</a>."
+
+#, fuzzy
+msgid "plugins.generic.shariff.block.displayName"
+msgstr "Блок приклучок Shariff"
+
+#, fuzzy
+msgid "plugins.generic.shariff.block.description"
+msgstr "Додајте копчиња за социјални мрежи на вашата страница без да ја загрозите приватноста на посетителите, со решението <a href=\"https://github.com/heiseonline/shariff\" target=\"_blank\">Shariff</a>."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service"
+msgstr "Услуги"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.twitter"
+msgstr "Twitter"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.facebook"
+msgstr "Facebook"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.linkedin"
+msgstr "LinkedIn"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.pinterest"
+msgstr "Pinterest"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.xing"
+msgstr "XING"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.whatsapp"
+msgstr "Whatsapp"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.addthis"
+msgstr "AddThis"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.tumblr"
+msgstr "Tumblr"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.flattr"
+msgstr "Flattr"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.diaspora"
+msgstr "diaspora*"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.reddit"
+msgstr "reddit"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.stumbleupon"
+msgstr "StumbleUpon"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.threema"
+msgstr "Threema"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.weibo"
+msgstr "Weibo"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.tencentweibo"
+msgstr "Tencent-Weibo"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.qzone"
+msgstr "Qzone"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.buffer"
+msgstr "Buffer"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.mail"
+msgstr "Е-пошта"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.print"
+msgstr "Печати"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.info"
+msgstr "Информации"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.flipboard"
+msgstr "Flipboard"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.pocket"
+msgstr "Pocket"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.telegram"
+msgstr "Telegram"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.vk"
+msgstr "vk"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme"
+msgstr "Тема"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme.standard"
+msgstr "стандардно"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme.grey"
+msgstr "сиво"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme.white"
+msgstr "бело"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position"
+msgstr "Позиција"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position.footer"
+msgstr "подножје"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position.sidebar"
+msgstr "странична лента"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position.submission"
+msgstr "страница на публикацијата"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.orientation"
+msgstr "Ориентација"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.orientation.vertical"
+msgstr "вертикално"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.orientation.horizontal"
+msgstr "хоризонтално"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.note"
+msgstr "Ако сакате да прикажувате колку пати е споделена страницата на социјалните мрежи, погледнете <a href=\"https://github.com/heiseonline/shariff-backend-php\" target=\"_blank\">Shariff PHP Backend</a> и README датотеката на приклучокот за дополнителните барања."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.description"
+msgstr "Овој приклучок ги имплементира услугите како што ги обезбедува <a href=\"https://github.com/heiseonline/shariff/releases\" target=\"_blank\">Shariff верзија 3.3.1</a>. Бидејќи нивната достапност може да се промени без најава, препорачливо е редовно да се проверува."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.note"
+msgstr "Треба да се има предвид и дека некои услуги може да се достапни само на одредени уреди или платформи (на пр. мобилни) или со инсталирани одредени апликации (на пр. Whatsapp). Овој приклучок ќе вметне копчиња за споделување во јавниот интерфејс на OJS за сите услуги избрани подолу, независно од достапноста на услугата на конкретниот уред или платформа."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.shared_content.note"
+msgstr "Овој приклучок со избраниот испорачувач на услугата ја споделува само URL адресата на страницата. Каков тип содржина ќе се прикаже јавно зависи од избраниот испорачувач и обично се извлекува од метаподатоците во HTML заглавието. Проверете кои метаподатоци споделувате во вашето HTML заглавие."
+
+#, fuzzy
+msgid "plugins.generic.shariff.share"
+msgstr "Сподели"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffAdditionalOptions"
+msgstr "Дополнителни поставки"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG"
+msgstr "Усогласеност со WCAG"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.description"
+msgstr "Користи контраст на бои усогласен со WCAG."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.heise.description"
+msgstr "Користи класичен контраст на бои."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading"
+msgstr "Наслов на блокот Shariff"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading.description"
+msgstr "Прикажи наслов над блокот Shariff (за подобра интеграција со некои теми; може да бара дополнителен css)."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink"
+msgstr "Врска за споделување на публикацијата"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink.publicationUrl"
+msgstr "URL на публикацијата"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink.doiUrl"
+msgstr "DOI URL на публикацијата (ако постои)"

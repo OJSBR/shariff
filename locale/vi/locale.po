@@ -1,0 +1,225 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: vi\n"
+
+
+#, fuzzy
+msgid "plugins.generic.shariff.displayName"
+msgstr "Trình cắm Shariff"
+
+#, fuzzy
+msgid "plugins.generic.shariff.description"
+msgstr "Thêm nút mạng xã hội vào trang của bạn mà không ảnh hưởng đến quyền riêng tư của người truy cập, nhờ giải pháp <a href=\"https://github.com/heiseonline/shariff\" target=\"_blank\">Shariff</a>."
+
+#, fuzzy
+msgid "plugins.generic.shariff.block.displayName"
+msgstr "Trình cắm khối Shariff"
+
+#, fuzzy
+msgid "plugins.generic.shariff.block.description"
+msgstr "Thêm nút mạng xã hội vào trang của bạn mà không ảnh hưởng đến quyền riêng tư của người truy cập, nhờ giải pháp <a href=\"https://github.com/heiseonline/shariff\" target=\"_blank\">Shariff</a>."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service"
+msgstr "Dịch vụ"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.twitter"
+msgstr "Twitter"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.facebook"
+msgstr "Facebook"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.linkedin"
+msgstr "LinkedIn"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.pinterest"
+msgstr "Pinterest"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.xing"
+msgstr "XING"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.whatsapp"
+msgstr "Whatsapp"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.addthis"
+msgstr "AddThis"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.tumblr"
+msgstr "Tumblr"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.flattr"
+msgstr "Flattr"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.diaspora"
+msgstr "diaspora*"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.reddit"
+msgstr "reddit"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.stumbleupon"
+msgstr "StumbleUpon"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.threema"
+msgstr "Threema"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.weibo"
+msgstr "Weibo"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.tencentweibo"
+msgstr "Tencent-Weibo"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.qzone"
+msgstr "Qzone"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.buffer"
+msgstr "Buffer"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.mail"
+msgstr "Thư điện tử"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.print"
+msgstr "In"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.info"
+msgstr "Thông tin"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.flipboard"
+msgstr "Flipboard"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.pocket"
+msgstr "Pocket"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.telegram"
+msgstr "Telegram"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.vk"
+msgstr "vk"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme"
+msgstr "Chủ đề"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme.standard"
+msgstr "tiêu chuẩn"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme.grey"
+msgstr "xám"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.theme.white"
+msgstr "trắng"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position"
+msgstr "Vị trí"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position.footer"
+msgstr "chân trang"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position.sidebar"
+msgstr "thanh bên"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.position.submission"
+msgstr "trang ấn phẩm"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.orientation"
+msgstr "Hướng"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.orientation.vertical"
+msgstr "dọc"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.orientation.horizontal"
+msgstr "ngang"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.note"
+msgstr "Nếu bạn muốn hiển thị số lần một trang được chia sẻ trên mạng xã hội, hãy xem <a href=\"https://github.com/heiseonline/shariff-backend-php\" target=\"_blank\">Shariff PHP Backend</a> và tệp README của trình cắm để biết các yêu cầu bổ sung."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.description"
+msgstr "Trình cắm này triển khai các dịch vụ như <a href=\"https://github.com/heiseonline/shariff/releases\" target=\"_blank\">Shariff phiên bản 3.3.1</a> cung cấp. Vì khả năng sử dụng các dịch vụ này có thể thay đổi mà không báo trước, bạn nên kiểm tra định kỳ."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.note"
+msgstr "Cũng cần lưu ý rằng một số dịch vụ có thể chỉ khả dụng trên những thiết bị hoặc nền tảng nhất định (ví dụ thiết bị di động) hoặc khi đã cài ứng dụng cụ thể (ví dụ Whatsapp). Trình cắm này sẽ chèn nút chia sẻ vào giao diện công khai của OJS cho mọi dịch vụ được chọn bên dưới, bất kể dịch vụ đó có khả dụng trên thiết bị hay nền tảng cụ thể hay không."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.service.shared_content.note"
+msgstr "Trình cắm này chỉ chia sẻ URL của trang với nhà cung cấp dịch vụ được chọn. Loại nội dung hiển thị công khai phụ thuộc vào nhà cung cấp đó và thường được lấy từ siêu dữ liệu trong phần đầu HTML. Hãy kiểm tra bạn đang chia sẻ siêu dữ liệu nào trong phần đầu HTML của mình."
+
+#, fuzzy
+msgid "plugins.generic.shariff.share"
+msgstr "Chia sẻ"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffAdditionalOptions"
+msgstr "Thiết lập bổ sung"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG"
+msgstr "Tuân thủ WCAG"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.description"
+msgstr "Dùng độ tương phản màu tuân thủ WCAG."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffEnableWCAG.heise.description"
+msgstr "Dùng độ tương phản màu cổ điển."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading"
+msgstr "Tiêu đề khối Shariff"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.shariffShowBlockHeading.description"
+msgstr "Hiển thị tiêu đề phía trên khối Shariff (để hòa hợp hơn với một số giao diện; có thể cần thêm css)."
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink"
+msgstr "Liên kết chia sẻ ấn phẩm"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink.publicationUrl"
+msgstr "URL của ấn phẩm"
+
+#, fuzzy
+msgid "plugins.generic.shariff.settings.publicationSharingLink.doiUrl"
+msgstr "URL DOI của ấn phẩm (nếu có)"
