@@ -101,9 +101,14 @@ class ShariffBlockPlugin extends BlockPlugin {
 		if (strcmp($context->getData('shariffPositionSelected'),'sidebar') == 0) {
 
     		// services
-    		$selectedServices = $context->getData('shariffServicesSelected');
-    		$preparedServices = array_map(function($arrayElement){return $arrayElement;}, $selectedServices);
+    		// A journal that never saved the settings of the plugin has no services (null): no buttons.
+    		$selectedServices = array_filter((array) ($context->getData('shariffServicesSelected') ?? []), 'is_string');
+    		$preparedServices = array_values($selectedServices);
     		$dataServicesString = implode(",", $preparedServices);
+    		if ($dataServicesString === '') {
+    			// No services, no block (as the buttons below the article).
+    			return '';
+    		}
 
     		// theme
     		$selectedTheme = $context->getData('shariffThemeSelected');
@@ -116,6 +121,7 @@ class ShariffBlockPlugin extends BlockPlugin {
     		$currentLocale = Locale::getLocale();
     		$locale = LocaleConversion::getIso1FromLocale($currentLocale) ?: substr($currentLocale, 0, 2);
 
+			$doiUrl = null;
 			$publicationSharingLink = $context->getData('shariffPublicationSharingLink');
 			if ($publicationSharingLink == 'doiUrl') {
 				$publication = $templateMgr->getTemplateVars('currentPublication');

@@ -267,9 +267,10 @@ class ShariffPlugin extends GenericPlugin {
 		$output =& $args[2];
 
 		// services
-		$selectedServices = $context->getData('shariffServicesSelected');
+		// A journal that never saved the settings of the plugin has no services (null): no buttons.
+		$selectedServices = array_filter((array) ($context->getData('shariffServicesSelected') ?? []), 'is_string');
 
-		$preparedServices = array_map(function($arrayElement){return $arrayElement;}, $selectedServices);
+		$preparedServices = array_values($selectedServices);
 		$dataServicesString = implode(",", $preparedServices);
 
 		if ($dataServicesString != "") {
@@ -285,6 +286,7 @@ class ShariffPlugin extends GenericPlugin {
 			$currentLocale = Locale::getLocale();
 			$locale = LocaleConversion::getIso1FromLocale($currentLocale) ?: substr($currentLocale, 0, 2);
 
+			$doiUrl = null;
 			$publicationSharingLink = $context->getData('shariffPublicationSharingLink');
 			if ($publicationSharingLink == 'doiUrl') {
 				$publication = $template->getTemplateVars('currentPublication');
