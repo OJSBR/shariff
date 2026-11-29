@@ -126,7 +126,7 @@ class ShariffBlockPlugin extends BlockPlugin {
 			
 			// urls
     		$requestedUrl = $doiUrl ?: $request->getCompleteUrl();
-    		$backendUrl = $request->getBaseUrl() .'/'. 'shariff-backend';
+    		$backendUrl = ShariffPlugin::getBackendUrl($request);
 
     		// assign variables to the templates
     		$templateMgr->assign('dataServicesString', $dataServicesString);

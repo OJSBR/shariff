@@ -18,6 +18,7 @@ define('SHARIFF_VERSION', '3.3.1');
 
 use APP\core\Application;
 use APP\template\TemplateManager;
+use PKP\core\Core;
 use PKP\facades\Locale;
 use PKP\i18n\LocaleConversion;
 use PKP\plugins\GenericPlugin;
@@ -27,6 +28,28 @@ use PKP\linkAction\LinkAction;
 use PKP\linkAction\request\RedirectAction;
 
 class ShariffPlugin extends GenericPlugin {
+	/** @var string Folder the optional Shariff PHP backend has to be unpacked into */
+	const SHARIFF_BACKEND_FOLDER = 'shariff-backend';
+
+	/**
+	 * Get the URL of the Shariff PHP backend, if it is installed.
+	 *
+	 * The backend (shariff-backend-php) is optional and has to be unpacked into a
+	 * "shariff-backend" folder at the top level of the installation. When it is not
+	 * there the attribute has to be left out altogether: Shariff only requests the
+	 * share counts when data-backend-url is set, and a folder that does not exist
+	 * lets the request fall through to OJS, which answers the page HTML that Shariff
+	 * then fails to parse as JSON.
+	 * @param $request PKPRequest
+	 * @return string The backend URL, or an empty string if it is not installed.
+	 */
+	static function getBackendUrl($request) {
+		if (!is_dir(Core::getBaseDir() . '/' . self::SHARIFF_BACKEND_FOLDER)) {
+			return '';
+		}
+		return $request->getBaseUrl() . '/' . self::SHARIFF_BACKEND_FOLDER;
+	}
+
 	/**
 	 * @copydoc Plugin::getDisplayName()
 	 */
@@ -271,9 +294,8 @@ class ShariffPlugin extends GenericPlugin {
 			}
 
 			// urls
-			$baseUrl = $request->getBaseUrl();
 			$requestedUrl = $doiUrl ?: $request->getCompleteUrl();
-			$backendUrl = $baseUrl .'/'. 'shariff-backend';
+			$backendUrl = self::getBackendUrl($request);
 			
 			// assign variables to the templates
 			$templateMgr = TemplateManager::getManager($request);
